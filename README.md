@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://laulj.github.io/"><img src="./assets/banner.png" width="100%" alt="Lau Lok Jing, full-stack engineer and smart contract auditor. I ship systems that hold up in production."></a>
+  <a href="https://laulokjing.com/"><img src="./assets/banner.png" width="100%" alt="Lau Lok Jing, full-stack engineer and smart contract auditor. I ship systems that hold up in production."></a>
 </p>
 
 **Full-stack engineer and smart contract auditor.** I build trading, DeFi and business systems in TypeScript and React, and review Solidity as a smart contract auditor. Based in Kuala Lumpur, working with clients in Malaysia and remotely.
 
-[Portfolio](https://laulj.github.io/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/laulj80/) &nbsp;&nbsp; [HackenProof](https://hackenproof.com/hackers/laulj80) &nbsp;&nbsp; [Email](mailto:lok.jing.lau.80@gmail.com)
+[Portfolio](https://laulokjing.com/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/laulj80/) &nbsp;&nbsp; [HackenProof](https://hackenproof.com/hackers/laulj80) &nbsp;&nbsp; [Email](mailto:lok.jing.lau.80@gmail.com)
 
 | **4** | **98%** | **6** | **IEEE** |
 |:--|:--|:--|:--|
@@ -53,7 +53,7 @@ Independent and competitive audits, with the reports published wherever the term
 | 2025 to now | Smart contract auditor | Independent and competitive audits, including 0xMarkets. Active on HackenProof. Cyfrin Updraft, Solidity developer and auditor track. |
 | 2024 | Published researcher, IEEE | [ACCR container code recognition](https://ieeexplore.ieee.org/document/10607358), built on the CCCR system. |
 | 2022 to 2023 | HarvardX CS50 | [CS50 Web](https://certificates.cs50.io/a6fe673a-4dd0-4ce3-97d7-6d6c16f582c5.pdf?size=A4) and [CS50x](https://courses.edx.org/certificates/d3d6c984cc294d3b8efaa040aa16a39f) certificates. |
-| 2022 | B.Eng. Electrical and Electronics, TARUMT | GPA 3.65 / 4.0. [Certificate](https://laulj.github.io/EEBachelorDegCertificate.pdf) |
+| 2022 | B.Eng. Electrical and Electronics, TARUMT | GPA 3.65 / 4.0. [Certificate](https://laulokjing.com/EEBachelorDegCertificate.pdf) |
 
 **Stack:** `TypeScript` `React 19` `Node.js` `SQLite` `Tailwind CSS` `Solidity` `Foundry` `Slither` `Python` `Go` `Docker` `GitHub Actions`
 
