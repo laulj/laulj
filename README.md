@@ -26,6 +26,8 @@ I'm open to new roles, and to client work: [websites and systems for businesses]
 
 They are built in TypeScript, Rust and Python, with React and PostgreSQL. Their code is private, so [ask me](mailto:lok.jing.lau.80@gmail.com) about any of them.
 
+**For code you can read now**, see [Portfolio Tracker](https://github.com/laulj/portfolio) and [Running Log](https://github.com/laulj/runningLog-App): two web apps in Django, React and TypeScript, with tests.
+
 ## For clients
 
 - **[efengspine.com](https://efengspine.com)**, a clinic in Shah Alam: 81 pages in English, Chinese and Malay. Built in 2023, rebuilt in 2026.
